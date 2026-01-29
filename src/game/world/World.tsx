@@ -1,7 +1,7 @@
-import SkyGradient from '../background/SkyGradient'
-import ParallaxStrips from '../background/ParallaxStrips'
-import PlayerSprite from '../player/PlayerSprite'
-import ZoneManager from './ZoneManager'
+import SkyGradient from '../background/SkyGradient';
+import ParallaxStrips from '../background/ParallaxStrips';
+import PlayerSprite from '../player/PlayerSprite';
+import ZoneManager from './ZoneManager';
 
 function LayerPlane({
   width,
@@ -10,18 +10,18 @@ function LayerPlane({
   z,
   color,
 }: {
-  width: number
-  height: number
-  y: number
-  z: number
-  color: string
+  width: number;
+  height: number;
+  y: number;
+  z: number;
+  color: string;
 }) {
   return (
     <mesh position={[0, y, z]}>
       <planeGeometry args={[width, height]} />
       <meshBasicMaterial color={color} />
     </mesh>
-  )
+  );
 }
 
 function World() {
@@ -47,7 +47,7 @@ function World() {
 
       <PlayerSprite />
     </group>
-  )
+  );
 }
 
-export default World
+export default World;

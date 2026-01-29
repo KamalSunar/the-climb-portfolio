@@ -4,7 +4,7 @@ function SkyGradient() {
       <planeGeometry args={[20, 10]} />
       <meshBasicMaterial color="#0b1626" />
     </mesh>
-  )
+  );
 }
 
-export default SkyGradient
+export default SkyGradient;

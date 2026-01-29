@@ -1,25 +1,25 @@
 export type ZoneWeather = {
-  rain?: boolean
-  snow?: boolean
-  fog?: boolean
-}
+  rain?: boolean;
+  snow?: boolean;
+  fog?: boolean;
+};
 
 export type ZoneAssets = {
-  ultra: string
-  far: string
-  mid: string
-  near: string
-  path: string
-}
+  ultra: string;
+  far: string;
+  mid: string;
+  near: string;
+  path: string;
+};
 
 export type ZoneData = {
-  id: 'z1' | 'z2' | 'z3' | 'z4' | 'z5'
-  xStart: number
-  xEnd: number
-  assets: ZoneAssets
-  weather: ZoneWeather
-  colorGrade?: string
-}
+  id: 'z1' | 'z2' | 'z3' | 'z4' | 'z5';
+  xStart: number;
+  xEnd: number;
+  assets: ZoneAssets;
+  weather: ZoneWeather;
+  colorGrade?: string;
+};
 
 export const ZONES: ZoneData[] = [
   {
@@ -102,4 +102,4 @@ export const ZONES: ZoneData[] = [
     },
     colorGrade: 'summit-night',
   },
-]
+];

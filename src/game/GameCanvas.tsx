@@ -1,9 +1,9 @@
-import { Canvas } from '@react-three/fiber'
-import OrthoCameraRig from './camera/OrthoCameraRig'
-import World from './world/World'
+import { Canvas } from '@react-three/fiber';
+import OrthoCameraRig from './camera/OrthoCameraRig';
+import World from './world/World';
 
-const BACKGROUND_COLOR = '#0e0f14'
-export const WORLD_PPU = 100
+const BACKGROUND_COLOR = '#0e0f14';
+export const WORLD_PPU = 100;
 
 function GameCanvas() {
   return (
@@ -14,7 +14,7 @@ function GameCanvas() {
         <World />
       </Canvas>
     </div>
-  )
+  );
 }
 
-export default GameCanvas
+export default GameCanvas;
